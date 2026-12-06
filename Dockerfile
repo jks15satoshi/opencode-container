@@ -88,8 +88,8 @@ ENV SYSTEM_USER=opencode
 # Global build arguments
 # ============================================
 # renovate: datasource=npm depName=@opencode/cli
-ARG OPENCODE_VERSION=2.4.4
-ARG OPENCODE_SHA256=b4b3fafd9eda1cf5f2cb6567717280eb21d0126910ede61790501435838429a4
+ARG OPENCODE_VERSION=2.4.5
+ARG OPENCODE_SHA256=94f24f5d090627f83c40dd104588d707328a4e55b35ee383ad1980596e1e745f
 
 # ============================================
 # Stage: OpenCode
@@ -136,8 +136,8 @@ RUN set -eux; \
 
 # Install OpenChamber
 # renovate: datasource=npm depName=@openchamber/web
-ARG OPENCHAMBER_VERSION=2.8.2
-ARG OPENCHAMBER_SHA256=2a28f4d1317ef330aca59b8d3c8d3e59777317456b8eb4b432566d9cacc0efd4
+ARG OPENCHAMBER_VERSION=2.9.0
+ARG OPENCHAMBER_SHA256=f16d42d708de871d9c1eefb6ad374dca85b6f7a60262a5c8606637a46dd5c42b
 RUN set -eux; \
     curl -fsSL "https://registry.npmjs.org/@openchamber/web/-/web-${OPENCHAMBER_VERSION}.tgz" -o /tmp/openchamber-web.tgz; \
     echo "${OPENCHAMBER_SHA256}  /tmp/openchamber-web.tgz" | sha256sum -c; \
