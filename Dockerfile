@@ -89,7 +89,7 @@ ENV SYSTEM_USER=opencode
 # ============================================
 # renovate: datasource=npm depName=@opencode/cli
 ARG OPENCODE_VERSION=2.5.1
-ARG OPENCODE_SHA256=9b25f2c95b31cee70ccd5b460bfe46c98051f290bbef01672bd6c1103c0699bc
+ARG OPENCODE_SHA256=c2ee82d22c8805ec18842ccb16d322b5b7b99a7c11453bfad6f7b556a73337b2
 
 # ============================================
 # Stage: OpenCode
