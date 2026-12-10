@@ -88,7 +88,7 @@ ENV SYSTEM_USER=opencode
 # Global build arguments
 # ============================================
 # renovate: datasource=npm depName=@opencode/cli
-ARG OPENCODE_VERSION=2.5.0
+ARG OPENCODE_VERSION=2.5.1
 ARG OPENCODE_SHA256=9b25f2c95b31cee70ccd5b460bfe46c98051f290bbef01672bd6c1103c0699bc
 
 # ============================================
