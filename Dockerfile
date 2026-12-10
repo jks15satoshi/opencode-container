@@ -3,7 +3,7 @@
 # ============================================
 # Base stage
 # ============================================
-FROM node:26-trixie-slim@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389 AS base
+FROM node:26-trixie-slim@sha256:d1bc497dd8ceb2b022365a924f667bca16d1cfe64079911ede70f426a8346818 AS base
 
 # renovate: datasource=npm depName=bun
 ARG BUN_VERSION=1.4.5
@@ -88,8 +88,8 @@ ENV SYSTEM_USER=opencode
 # Global build arguments
 # ============================================
 # renovate: datasource=npm depName=@opencode/cli
-ARG OPENCODE_VERSION=2.5.0
-ARG OPENCODE_SHA256=9b25f2c95b31cee70ccd5b460bfe46c98051f290bbef01672bd6c1103c0699bc
+ARG OPENCODE_VERSION=2.5.1
+ARG OPENCODE_SHA256=c2ee82d22c8805ec18842ccb16d322b5b7b99a7c11453bfad6f7b556a73337b2
 
 # ============================================
 # Stage: OpenCode
