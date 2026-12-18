@@ -7,8 +7,8 @@ FROM node:26-trixie-slim@sha256:733cc443cf6497f7bbaa3e522c0367f36a806b53713eae68
 
 # renovate: datasource=npm depName=bun
 ARG BUN_VERSION=1.5.0
-ARG BUN_SHA256_AMD64=94559b3b528995a49452f9f2404cec74f2efd7d06e0a000a8cd214b02c3666eb
-ARG BUN_SHA256_ARM64=18656a3bf0ea5641f5796ae4213b75255579a70a0fded2f337933785568cdf84
+ARG BUN_SHA256_AMD64=a88270d43012c3dd0bf41f1977af753851c383b179c889ae1dba822c43533b8e
+ARG BUN_SHA256_ARM64=24f0230bcb70747cf48920197a22ba4e057d67636381a3a764b6a77f7062f159
 
 # Install common agent tools / dev dependencies + gosu for privilege dropping
 RUN apt-get update && apt-get install -y --no-install-recommends \
@@ -88,8 +88,8 @@ ENV SYSTEM_USER=opencode
 # Global build arguments
 # ============================================
 # renovate: datasource=npm depName=@opencode/cli
-ARG OPENCODE_VERSION=2.6.3
-ARG OPENCODE_SHA256=3f9f527a55373191a17ad0c5e78f3bee9e6bc0bdf2701637c08867239ed2c353
+ARG OPENCODE_VERSION=2.6.4
+ARG OPENCODE_SHA256=00d56e53a9f6e27bda4cb49b9f815be857d2575e0154ada75ca2e8b75b4e8115
 
 # ============================================
 # Stage: OpenCode
