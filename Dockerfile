@@ -137,7 +137,7 @@ RUN set -eux; \
 # Install OpenChamber
 # renovate: datasource=npm depName=@openchamber/web
 ARG OPENCHAMBER_VERSION=2.11.0
-ARG OPENCHAMBER_SHA256=ba6ad289dd50217a9ca586e71989326ce9dbf1e817115505c344677badbc406a
+ARG OPENCHAMBER_SHA256=64b8ed7a5ee1a531a7d99210af0fa1dac000470e674ff383ae9e55103f50cabf
 RUN set -eux; \
     curl -fsSL "https://registry.npmjs.org/@openchamber/web/-/web-${OPENCHAMBER_VERSION}.tgz" -o /tmp/openchamber-web.tgz; \
     echo "${OPENCHAMBER_SHA256}  /tmp/openchamber-web.tgz" | sha256sum -c; \
