@@ -136,7 +136,7 @@ RUN set -eux; \
 
 # Install OpenChamber
 # renovate: datasource=npm depName=@openchamber/web
-ARG OPENCHAMBER_VERSION=2.10.2
+ARG OPENCHAMBER_VERSION=2.11.0
 ARG OPENCHAMBER_SHA256=ba6ad289dd50217a9ca586e71989326ce9dbf1e817115505c344677badbc406a
 RUN set -eux; \
     curl -fsSL "https://registry.npmjs.org/@openchamber/web/-/web-${OPENCHAMBER_VERSION}.tgz" -o /tmp/openchamber-web.tgz; \
